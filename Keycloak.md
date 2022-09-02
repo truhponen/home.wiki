@@ -1,1 +1,1 @@
-'bin/kc.[sh|bat] start --proxy <mode>'
+`bin/kc.[sh|bat] start --proxy edge`
