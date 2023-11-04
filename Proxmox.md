@@ -3,7 +3,10 @@
 Instructions copied from Roaster-Dude https://www.reddit.com/r/Proxmox/comments/tgojp1/removing_proxmox_subscription_notice/?share_id=S5V91w5M7jBQ7jAn2bnwn&utm_content=2&utm_medium=android_app&utm_name=androidcss&utm_source=share&utm_term=14
 
 1. Login to proxmox server.
-2. Change folder `cd /usr/share/javascript/proxmox-widget-toolkit`
+2. Change folder 
+
+    cd /usr/share/javascript/proxmox-widget-toolkit
+
 3. Backup file `cp proxmoxlib.js proxmoxlib.js.bak`
 4. Edit file `nano proxmoxlib.js`
 5. Change `.data.status.toLowerCase() !== 'active')` to `.data.status.toLowerCase() == 'active')`
