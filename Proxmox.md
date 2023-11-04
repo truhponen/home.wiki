@@ -1,4 +1,4 @@
-## How to remove “You do not have a valid subscription for this server”. 
+How to remove “You do not have a valid subscription for this server”
 
 Instructions copied from Roaster-Dude https://www.reddit.com/r/Proxmox/comments/tgojp1/removing_proxmox_subscription_notice/?share_id=S5V91w5M7jBQ7jAn2bnwn&utm_content=2&utm_medium=android_app&utm_name=androidcss&utm_source=share&utm_term=14
 
