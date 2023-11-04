@@ -4,6 +4,8 @@ Followed these instructions:
 * https://cloudinfrastructureservices.co.uk/how-to-install-nfs-on-debian-11-server/
 * https://www.atlantic.net/dedicated-server-hosting/how-to-install-and-configure-nfs-server-on-debian-11/
 
+## Steps
+
 1. Create folder
 
 2. Add to "exports"-file...
