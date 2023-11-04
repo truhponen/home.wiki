@@ -7,8 +7,16 @@ Instructions copied from Roaster-Dude https://www.reddit.com/r/Proxmox/comments/
 
         cd /usr/share/javascript/proxmox-widget-toolkit
 
-3. Backup file `cp proxmoxlib.js proxmoxlib.js.bak`
-4. Edit file `nano proxmoxlib.js`
+3. Backup file 
+
+        cp proxmoxlib.js proxmoxlib.js.bak
+
+4. Edit file  
+
+        nano proxmoxlib.js
+
 5. Change `.data.status.toLowerCase() !== 'active')` to `.data.status.toLowerCase() == 'active')`
 5. Save file
-6. Restart Proxmox e.g. `systemctl restart pveproxy.service`
+6. Restart Proxmox e.g.  
+
+        systemctl restart pveproxy.service
