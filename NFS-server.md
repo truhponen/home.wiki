@@ -1,5 +1,3 @@
-# NFS server
-
 Add new folder to
 `sudo nano /etc/exports`
 
