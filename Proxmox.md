@@ -5,7 +5,7 @@ Instructions copied from Roaster-Dude https://www.reddit.com/r/Proxmox/comments/
 1. Login to proxmox server.
 2. Change folder 
 
-    cd /usr/share/javascript/proxmox-widget-toolkit
+        cd /usr/share/javascript/proxmox-widget-toolkit
 
 3. Backup file `cp proxmoxlib.js proxmoxlib.js.bak`
 4. Edit file `nano proxmoxlib.js`
