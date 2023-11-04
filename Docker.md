@@ -1,4 +1,4 @@
-## Creating container image using Docker
+# Creating container image using Docker
 
 To Docker hub
 
