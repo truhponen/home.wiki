@@ -1,6 +1,8 @@
 # Mounting NFS drive
 
-Followed these instructions: https://cloudinfrastructureservices.co.uk/how-to-install-nfs-on-debian-11-server/
+Followed these instructions:
+* https://cloudinfrastructureservices.co.uk/how-to-install-nfs-on-debian-11-server/
+* https://www.atlantic.net/dedicated-server-hosting/how-to-install-and-configure-nfs-server-on-debian-11/
 
 1. Create folder
 
@@ -14,7 +16,7 @@ Followed these instructions: https://cloudinfrastructureservices.co.uk/how-to-in
 
 4. Restart NFS server
 
-        systemctl restart nfs-server
+        sudo systemctl restart nfs-server
         
 5. Create volume in Docker / Portainer
 
