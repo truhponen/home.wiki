@@ -1,4 +1,4 @@
-## Mounting NFS drive
+# Mounting NFS drive
 
 Followed these instructions: https://cloudinfrastructureservices.co.uk/how-to-install-nfs-on-debian-11-server/
 
