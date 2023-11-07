@@ -14,7 +14,7 @@ In node's CLI
 
     `lrwxrwxrwx 1 root root 13 Nov  7 17:07 usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_d26ec6380919ec119f4839cc47486eb0-if00-port0 -> ../../ttyUSB0`
 
-2. Check owner of "file"
+2. Check details of "file" that represents connection...
 
         ls -l /dev/ttyUSB0
 
