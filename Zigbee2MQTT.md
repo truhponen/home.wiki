@@ -1,6 +1,10 @@
-Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
+I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox's LXC-container.
 
-In Node
+To make my Zigbee network to work ...
+
+# Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
+
+In node's CLI
 
 1. Check where USB device is connected
 
@@ -37,3 +41,9 @@ In Node
     `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
 
 8. Restart container - I used browser UI
+
+9. Now you can define in Zigbee2MQTT's "configuration.yaml"
+
+       port: /dev/ttyUSB0
+
+... and this was enough at least in my case.
