@@ -2,6 +2,7 @@ I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox's
 
 To make my Zigbee network to work ...
 
+
 # Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
 
 In node's CLI
