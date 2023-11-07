@@ -1,7 +1,6 @@
-I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox's LXC-container.
+_I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox's LXC-container._
 
-To make my Zigbee network to work ...
-
+_To make my Zigbee network to work ..._
 
 # Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
 
