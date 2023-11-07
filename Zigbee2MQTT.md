@@ -50,7 +50,9 @@ In node's CLI
 
 # Making Sonoff ZBDongle-E a router
 
-These were good instructions...
+I used https://www.vandyke.com/products/securecrt/ for flashing...
+
+In general these were good instructions...
  
 https://sonoff.tech/wp-content/uploads/2022/11/SONOFF-Zigbee-3.0-USB-dongle-plus-firmware-flashing-.pdf
 
