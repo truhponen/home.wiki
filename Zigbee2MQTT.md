@@ -32,5 +32,8 @@ In Node
 
 7. Add two rows. In first line you need number: In second line you need "file".
 
-    lxc.cgroup.devices.allow: c 188:* rwm
-    lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file
+    `lxc.cgroup.devices.allow: c 188:* rwm`
+
+    `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
+
+8. Restart container - I used browser UI
