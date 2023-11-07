@@ -48,7 +48,7 @@ In node's CLI
 
 ... and this was enough at least in my case.
 
-# Making Sonoff ZBDongle-P a router
+# Making Sonoff ZBDongle-E a router
 
 These were good instructions...
  
