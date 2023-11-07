@@ -22,7 +22,7 @@ In node's CLI
 
     `crw-rw---- 1 root root 188, 0 Nov  7 18:18 /dev/ttyUSB0`
 
-4. Change owner to user 100000 and group100000. This means that in container root owns file. If not changed owner in container is "nobody" and Docker cannot use device.
+4. Change owner to user 100000 and group100000. This means that in container root owns file. If not changed owner in container is "nobody" and program running in container cannot use device.
 
         chown 100000:100000 /dev/ttyUSB0
 
