@@ -1,0 +1,36 @@
+Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
+
+In Node
+
+1. Check where USB device is connected
+
+        ls -l /dev/serial/by-id
+
+2. Result is something like ...
+
+    `lrwxrwxrwx 1 root root 13 Nov  7 17:07 usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_d26ec6380919ec119f4839cc47486eb0-if00-port0 -> ../../ttyUSB0`
+
+2. Check owner of "file"
+
+        ls -l /dev/ttyUSB0
+
+3. Result is something like. Pay attention to number (in my case 188) ...
+
+    `crw-rw---- 1 root root 188, 0 Nov  7 18:18 /dev/ttyUSB0`
+
+4. Change owner to user 100000 and group100000. This means that in container root owns file. If not changed owner in container is "nobody"
+
+        chown 100000:100000 /dev/ttyUSB0
+
+5. Result is something like ...
+
+    `crw-rw---- 1 100000 100000 188, 0 Nov  7 18:18 /dev/ttyUSB0`
+
+6. Edit container configuration
+
+        nano /etc/pve/lxc/101.conf
+
+7. Add two rows. In first line you need number: In second line you need "file".
+
+    lxc.cgroup.devices.allow: c 188:* rwm
+    lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file
