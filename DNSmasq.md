@@ -17,3 +17,11 @@
 5. Create additional config file
 
         nano /etc/dnsmasq.more.conf
+
+6. Add configs
+
+    `domain-needed`
+
+    `local=/koti/`
+
+    `address=/koti/192.168.68.3`
