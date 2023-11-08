@@ -30,7 +30,7 @@ Snippets combined from
 
     * swap 1024
 
-    * disk 4Gb (you cannot decrease)
+    * disk 4Gb (you cannot in practice decrease)
 
 2. Add Docker repository
 
