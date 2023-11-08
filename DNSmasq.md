@@ -1,14 +1,14 @@
 1. Update
 
-    apt-get update
+        apt-get update
 
 2. Install
 
-    apt-get install dnsmasq
+        apt-get install dnsmasq
 
 3. Edit
 
-    nano /etc/dnsmasq.conf
+        nano /etc/dnsmasq.conf
 
 4. Uncomment
 
@@ -16,4 +16,4 @@
 
 5. Create
 
-    nano /etc/dnsmasq.more.conf
+        nano /etc/dnsmasq.more.conf
