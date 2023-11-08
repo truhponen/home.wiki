@@ -1,14 +1,14 @@
 1. Update
 
-        apt-get update
+       apt-get update
 
 2. Install
 
-        apt-get install dnsmasq
+       apt-get install dnsmasq
 
 3. Edit
 
-        nano /etc/dnsmasq.conf
+       nano /etc/dnsmasq.conf
 
 4. Uncomment additional config file
 
@@ -16,7 +16,7 @@
 
 5. Create additional config file
 
-        nano /etc/dnsmasq.more.conf
+       nano /etc/dnsmasq.more.conf
 
 6. Add configs
 
@@ -28,4 +28,4 @@
 
 7. Test
 
-        nslookup tamakin.koti localhost
+       nslookup tamakin.koti localhost
