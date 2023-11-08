@@ -10,10 +10,10 @@
 
         nano /etc/dnsmasq.conf
 
-4. Uncomment
+4. Uncomment additional config file
 
     `conf-file=/etc/dnsmasq.more.conf`
 
-5. Create
+5. Create additional config file
 
         nano /etc/dnsmasq.more.conf
