@@ -25,3 +25,7 @@
     `local=/koti/`
 
     `address=/koti/192.168.68.3`
+
+7. Test
+
+        nslookup tamakin.koti localhost
