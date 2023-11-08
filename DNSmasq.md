@@ -36,4 +36,4 @@
 
 9. Test
 
-       nslookup tamakin.koti localhost
+       nslookup tamakin.koti 192.168.68.102
