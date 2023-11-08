@@ -22,7 +22,15 @@ Snippets combined from
 - https://docs.docker.com/engine/install/debian/
 - https://docs.portainer.io/start/install-ce/server/docker/linux
 
-1. Create Debian Container
+1. Create Debian Container. Make it small first.
+
+    * cores: 1
+
+    * memory 1024
+
+    * swap 1024
+
+    * disk 4Gb (you cannot decrease)
 
 2. Add Docker repository
 
