@@ -26,6 +26,14 @@
 
     `address=/koti/192.168.68.3`
 
-7. Test
+7. Restart DNSmasq
+
+       systemctl restart dnsmasq
+
+8. Check status of DNSmasq
+
+       systemctl status dnsmasq
+
+9. Test
 
        nslookup tamakin.koti localhost
