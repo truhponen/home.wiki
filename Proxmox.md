@@ -24,3 +24,28 @@ Similar instruction are available also in https://dannyda.com/2020/05/17/how-to-
 6. Restart Proxmox e.g.  
 
         systemctl restart pveproxy.service
+
+# Enable SSH (with password) to container
+
+1. Go to host
+
+2. Attach container to host
+
+       lxc-attach --name <ID>
+
+3. Edit SSH-config in container
+
+       nano /etc/ssh/sshd_config
+
+4. Change ...
+
+    `#change the line PermitRootLogin without-password`
+
+    to
+
+    `PermitRootLogin yes`
+
+5. Save and restart ssh service
+
+    service ssh restart
+
