@@ -16,6 +16,9 @@ In node's CLI
 
         SUBSYSTEM=="tty", ATTRS{removable}=="removable", OWNER="100000", GROUP="100000"
 
+* "tty" refers to USB
+* "removable" distinguish removable devices
+
 3. Reload udev rules
 
         udevadm control --reload
@@ -34,6 +37,9 @@ In node's CLI
 
         ls -al /dev/ttyUSB0
 
+8. Result is something like ...
+
+    `crw-rw---- 1 100000 100000 188, 0 Nov  7 18:18 /dev/ttyUSB0`
 
 
 # Update configuration of container
