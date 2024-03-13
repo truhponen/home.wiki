@@ -75,47 +75,15 @@ Problem of this approach is that you need to CHOWN file every time USB device is
 
 In node's CLI
 
-1. Check where USB device is connected
-
-        ls -l /dev/serial/by-id
-
-2. Result is something like ...
-
-    `lrwxrwxrwx 1 root root 13 Nov  7 17:07 usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_d26ec6380919ec119f4839cc47486eb0-if00-port0 -> ../../ttyUSB0`
-
-2. Check details of "file" that represents connection...
-
-        ls -l /dev/ttyUSB0
-
-3. Result is something like. Pay attention to number (in my case 188) ...
-
-    `crw-rw---- 1 root root 188, 0 Nov  7 18:18 /dev/ttyUSB0`
-
-4. Change owner to user 100000 and group100000. This means that in container root owns file. If not changed owner in container is "nobody" and program running in container cannot use device.
+1. Change owner to user 100000 and group 100000. This means that in container root owns file. If not changed owner in container is "nobody" and program running in container cannot use device.
 
         chown 100000:100000 /dev/ttyUSB0
 
-5. Result is something like ...
+2. Result is something like ...
 
     `crw-rw---- 1 100000 100000 188, 0 Nov  7 18:18 /dev/ttyUSB0`
 
-6. Edit container configuration
-
-        nano /etc/pve/lxc/101.conf
-
-7. Add two rows. In first line you need number: In second line you need "file".
-
-    `lxc.cgroup.devices.allow: c 188:* rwm`
-
-    `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
-
-8. Restart container - I used browser UI
-
-9. Now you can define in Zigbee2MQTT's "configuration.yaml"
-
-       port: /dev/ttyUSB0
-
-... and this was enough at least in my case.
+  
 
 # Making Sonoff ZBDongle-E a router
 
