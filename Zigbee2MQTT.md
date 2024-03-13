@@ -32,7 +32,7 @@ In node's CLI
 
 7. Check owner of file...
 
-    ls -al /dev/ttyUSB0
+        ls -al /dev/ttyUSB0
 
 
 
