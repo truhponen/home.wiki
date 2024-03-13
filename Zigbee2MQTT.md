@@ -79,6 +79,14 @@ In node's CLI
 
         udevadm info /dev/ttyUSB0
 
+* Check details of path
+
+        udevadm info -a /dev/bus/usb/001/022
+
+* 001 and 002 you find with 
+
+        lsusb
+
 # Making USB usable in LXC-container (OLD)
 
 Problem of this approach is that you need to CHOWN file every time USB device is removed 
