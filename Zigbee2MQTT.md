@@ -2,7 +2,61 @@ _I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox'
 
 _To make my Zigbee network to work ..._
 
-# Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
+# Making USB usable in LXC-container
+
+Goal is to change owner and group of files representing USB-device
+
+In node's CLI
+
+1. Create udev rule-file
+
+        nano /etc/udev/rules.d/usb-ITead_Sonoff_Zigbee.rules
+
+2. Add row
+
+        SUBSYSTEM=="tty", ATTRS{removable}=="removable", OWNER="100000", GROUP="100000"
+
+3. Reload udev rules
+
+        udevadm control --reload
+
+4. Unplug and plug USB device
+
+5. Check where USB device is connected
+
+        ls -l /dev/serial/by-id
+
+6. Result is something like ...
+
+    `lrwxrwxrwx 1 root root 13 Nov  7 17:07 usb-ITead_Sonoff_Zigbee_3.0_USB_Dongle_Plus_d26ec6380919ec119f4839cc47486eb0-if00-port0 -> ../../ttyUSB0`
+
+7. Check owner of file...
+
+    ls -al /dev/ttyUSB0
+
+
+
+# Update configuration of container
+
+1. Edit container configuration
+
+        nano /etc/pve/lxc/101.conf
+
+2. Add two rows. In first line you need number: In second line you need "file".
+
+    `lxc.cgroup.devices.allow: c 188:* rwm`
+
+    `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
+
+3. Restart container - I used browser UI
+
+9. Now you can define in Zigbee2MQTT's "configuration.yaml"
+
+       port: /dev/ttyUSB0
+
+... and this was enough at least in my case.
+
+# OLD Connecting Sonoff ZBDongle-P to LXC-container in Proxmox
 
 In node's CLI
 
