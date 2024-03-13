@@ -34,7 +34,6 @@ _To make my Zigbee network to work ..._
 
        port: /dev/ttyUSB0
 
-
 # Making USB usable in LXC-container (NEW)
 
 Goal is to change owner and group of files representing USB-device
@@ -56,7 +55,9 @@ In node's CLI
 
         udevadm control --reload
 
-4. Unplug and plug USB device
+4. Unplug and plug USB device or retrigger rule
+
+        udevadm trigger
 
 7. Check owner of file...
 
@@ -68,6 +69,15 @@ In node's CLI
 
 7. Restart container - I used browser UI
 
+### Useful udev commands
+
+* Debugging
+
+        udevadm test $(udevadm info -q path -n /dev/ttyUSB0)
+
+* Check attributes
+
+        devadm info --attribute-walk /dev/bus/usb/008/023
 
 # Making USB usable in LXC-container (OLD)
 
