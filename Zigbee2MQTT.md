@@ -77,7 +77,7 @@ In node's CLI
 
 * Check attributes
 
-        devadm info --attribute-walk /dev/bus/usb/008/023
+        udevadm info /dev/ttyUSB0
 
 # Making USB usable in LXC-container (OLD)
 
