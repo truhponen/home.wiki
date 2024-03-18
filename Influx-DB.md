@@ -5,3 +5,15 @@ To remove measurements, for example, sun rise events that were created due to re
 Note! "Z" standing for "Zero time timezone", i.e. times are UTC times.
 
     influx delete --bucket homeassistant --start '2024-03-17T08:00:00Z' --stop '2024-03-17T18:00:00Z' --predicate '_measurement="sensor.aurinko_state"'
+
+https://docs.influxdata.com/influxdb/v2/write-data/delete-data/
+
+# Calculate
+
+    from(bucket: "homeassistant")
+      |> range(start: v.timeRangeStart, stop: v.timeRangeStop)
+      |> filter(fn: (r) => r["_measurement"] == "sensor.valoautomatiikka_end_brightness")
+      |> filter(fn: (r) => r["_field"] == "value")
+      |> map(fn: (r) => ({r with _value: r._value / 100.0 * 60.0}))
+
+https://docs.influxdata.com/flux/v0/stdlib/universe/map/#square-the-value-in-each-row
