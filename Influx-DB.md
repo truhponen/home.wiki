@@ -4,9 +4,9 @@ To remove measurements, for example, sun rise events that were created due to re
 
 This is for UTC+2 time zone
 
-    start=2024-03-22T10:18:00+02:00 \
-    stop=2024-03-22T10:20:00+02:00 \
-    influx delete --bucket homeassistant --start '$start' --stop '$start' --predicate '_measurement="sensor.aurinko_state"'
+    start='2024-03-22T10:18:00+02:00' \
+    stop='2024-03-22T10:20:00+02:00' \
+    influx delete --bucket homeassistant --start $start --stop $stop --predicate '_measurement="sensor.aurinko_state"'
 
 This is for UTC time zone - "Z" standing for "Zero time timezone".
 
