@@ -4,7 +4,7 @@ To remove measurements, for example, sun rise events that were created due to re
 
 Note! "Z" standing for "Zero time timezone", i.e. times are UTC times.
 
-    influx delete --bucket homeassistant --start '2024-03-17T08:00:00Z' --stop '2024-03-17T18:00:00Z' --predicate '_measurement="sensor.aurinko_state"'
+    influx delete --bucket homeassistant --start '2024-03-17T08:00:00Z' --stop '2024-03-17T09:00:00Z' --predicate '_measurement="sensor.aurinko_state"'
 
 https://docs.influxdata.com/influxdb/v2/write-data/delete-data/#delete-data-using-the-influx-cli
 
