@@ -2,7 +2,11 @@
 
 To remove measurements, for example, sun rise events that were created due to restart of home assistant, run this in influxDB container.
 
-Note! "Z" standing for "Zero time timezone", i.e. times are UTC times.
+This is for UTC+2 time zone
+
+    influx delete --bucket homeassistant --start '2024-03-22T10:18:00+02:00' --stop '2024-03-22T10:20:00+02:00' --predicate '_measurement="sensor.aurinko_state"'
+
+This is for UTC time zone - "Z" standing for "Zero time timezone".
 
     influx delete --bucket homeassistant --start '2024-03-17T08:00:00Z' --stop '2024-03-17T09:00:00Z' --predicate '_measurement="sensor.aurinko_state"'
 
