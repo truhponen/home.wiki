@@ -1,0 +1,1 @@
+https://wiki.alpinelinux.org/wiki/Setting_up_a_Samba_server
