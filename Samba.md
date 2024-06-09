@@ -10,6 +10,5 @@ https://dev.to/oswllt/proxmox-bind-smb-mount-to-unprivileged-lxc-container-the-e
 file_mode=0755,dir_mode=0755,uid=1000,gid=1000 
 
     //192.168.xxx.xxx/share  /path/to/folder cifs credentials=/path/to/.smbcredentials,file_mode=0755,dir_mode=0755,uid=1000,gid=1000  0  0
-
-
+ 
     mount -t cifs -o vers=1.0,username=[username] //192.168.68.142/Family /mnt/lacie-cloudbox
