@@ -1,8 +1,14 @@
 # Installation
 
-1. Run following Docker command. Command maps certificates from mounted directory to Portainer default files
+1. Run following Docker commands. Command maps certificates from mounted directory to Portainer default files
 
-    Note that command is incorrect in Portainer documentation https://docs.portainer.io/start/install-ce/server/docker/linux#deployment
+    Portainer documentation https://docs.portainer.io/start/install-ce/server/docker/linux#deployment
+
+        docker stop portainer
+
+        docker rm portainer
+
+        docker pull portainer/portainer-ce:latest
 
         docker run -d -p 8000:8000 -p 9000:9000 -p 9443:9443 \
         --name portainer --restart=always --network=home-automation_home-automation \
