@@ -5,9 +5,9 @@ Portainer documentation https://docs.portainer.io/start/install-ce/server/docker
 
        docker network create \
          --driver=bridge \
-         --subnet=172.28.0.0/16 \
-         --ip-range=172.28.5.0/24 \
-         --gateway=172.28.5.254 \
+         --subnet=172.20.0.0/16 \
+         --ip-range=172.20.0.0/24 \
+         --gateway=172.20.0.1 \
          br0
 
 2. Stop current Portainer
