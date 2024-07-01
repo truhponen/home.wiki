@@ -8,7 +8,7 @@ Portainer documentation https://docs.portainer.io/start/install-ce/server/docker
          --subnet=172.20.0.0/16 \
          --ip-range=172.20.0.0/24 \
          --gateway=172.20.0.1 \
-         default_network
+         default-network
 
 2. Stop current Portainer
 
