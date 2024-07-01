@@ -3,7 +3,7 @@ Portainer documentation https://docs.portainer.io/start/install-ce/server/docker
 
 1. Stop current Portainer
 
-        docker stop portainer
+       docker stop portainer
 
 2. Remove current Portainer 
 
