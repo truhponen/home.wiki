@@ -12,6 +12,9 @@ Migrate LXCs using Proxmox Backup Server (PBS)
 
 ## Steps
 
-Configure both nodes to use same backup storage.
+Configure both nodes to use same backup Datastore.
+
+1. Create user
+
 
 Set zfs-node as "DatastoreAdmin" in PBS so that it sees backups of ext4-node.
