@@ -8,6 +8,7 @@ Based on
 * https://raspberrypi.stackexchange.com/questions/40974/access-network-samba-share-from-pi-client
 * https://dev.to/oswllt/proxmox-bind-smb-mount-to-unprivileged-lxc-container-the-easy-way-3l4k
 
+Edit fstab
 
     nano /etc/fstab
 
