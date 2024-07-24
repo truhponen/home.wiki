@@ -4,8 +4,11 @@ https://wiki.alpinelinux.org/wiki/Setting_up_a_Samba_server
 
 # Client
 
-https://raspberrypi.stackexchange.com/questions/40974/access-network-samba-share-from-pi-client
-https://dev.to/oswllt/proxmox-bind-smb-mount-to-unprivileged-lxc-container-the-easy-way-3l4k
+Based on 
+* https://raspberrypi.stackexchange.com/questions/40974/access-network-samba-share-from-pi-client
+* https://dev.to/oswllt/proxmox-bind-smb-mount-to-unprivileged-lxc-container-the-easy-way-3l4k
+
+    nano /etc/fstab
 
 file_mode=0755,dir_mode=0755,uid=1000,gid=1000 
 
