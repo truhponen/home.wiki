@@ -24,6 +24,14 @@ Content of configuration
     force directory mode = 0755
     path = /config-local
 
+Create user
+
+    adduser manager
+
+Add Samba password
+
+    smbpasswd -a manager
+
 # Client
 
 Based on 
