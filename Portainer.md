@@ -31,9 +31,9 @@ Portainer documentation https://docs.portainer.io/start/install-ce/server/docker
 
 # Common issues
 
-Bad Gateway from Cloudflare to Portainer is due to fact that Portainer container is not in same network with Cloudflared.
+* Bad Gateway from Cloudflare to Portainer is due to fact that Portainer container is not in same network with Cloudflared.
 
-Startup fails due to conflict with port 8000
+* Startup fails due to conflict with port 8000
 
        docker run -d -p 9000:9000 -p 9443:9443 \
        --name portainer --restart=always --network=default-network \
