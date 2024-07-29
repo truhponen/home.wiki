@@ -15,7 +15,7 @@
         //192.168.68.104/config /mnt/config/104 cifs username=[username],password=[password],file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
         //192.168.68.105/config /mnt/config/105 cifs username=[username],password=[password],file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
         //192.168.68.106/config /mnt/config/106 cifs username=[username],password=[password],file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
-        //192.168.68.107/config /mnt/config/107 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+        //192.168.68.107/config /mnt/config/107 cifs username=[username],password=[password],file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
 
 # Mount folder to LXC
 
