@@ -1,3 +1,21 @@
+# Setting up Proxmox node
+
+1. Create node with ZFS-file system
+
+2. Update udev so that USB devices can be exposed to containers
+
+3. Mounting Lacie Cloud box in fstab. This has to be done on OS level as SMB version 1 is not supported by Proxmox
+
+    //192.168.68.142/Family /mnt/lacie-cloudbox cifs vers=1.0,username=datacenter,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+
+# Mounting Config shares in fstab because Proxmox doesn't allow control of uid and gid values
+//192.168.68.101/config /mnt/config/101 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+//192.168.68.103/config /mnt/config/103 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+//192.168.68.104/config /mnt/config/104 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+//192.168.68.105/config /mnt/config/105 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+//192.168.68.106/config /mnt/config/106 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+//192.168.68.107/config /mnt/config/107 cifs username=manager,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+
 # Mount folder to LXC
 
     pct set [ID] -mp0 /mnt/config,mp=/config-shared
