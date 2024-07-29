@@ -6,7 +6,7 @@
 
 3. Mount Lacie Cloud box in fstab. This has to be done on OS level as SMB version 1 is not supported by Proxmox
 
-    //192.168.68.142/Family /mnt/lacie-cloudbox cifs vers=1.0,username=datacenter,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
+        //192.168.68.142/Family /mnt/lacie-cloudbox cifs vers=1.0,username=datacenter,password=12345,file_mode=0755,dir_mode=0755,uid=100000,gid=100000  0  0
 
 4. Mount Config shares in fstab because Proxmox doesn't allow control of uid and gid values
 
