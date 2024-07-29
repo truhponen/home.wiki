@@ -2,7 +2,35 @@
 
 1. Create node with ZFS-file system
 
-2. Update udev so that USB devices can be exposed to containers
+2. Create udev rule that make USB devices exposable to containers (modify uid and gid)
+
+   Create udev rule-file
+
+       nano /etc/udev/rules.d/usb-ITead_Sonoff_Zigbee.rules
+
+   Add row
+
+       SUBSYSTEM=="tty", ATTRS{removable}=="removable", OWNER="100000", GROUP="100000"
+
+   * "tty" refers to USB
+   * "removable" distinguish removable devices
+
+   Reload udev rules
+
+       udevadm control --reload
+
+   Unplug and plug USB device or retrigger rule
+
+       udevadm trigger
+
+   Check owner of file...
+
+       ls -al /dev/ttyUSB0
+
+   Result is something like ...
+
+   `crw-rw---- 1 100000 100000 188, 0 Nov  7 18:18 /dev/ttyUSB0`
+
 
 3. Mount Lacie Cloud box in fstab. This has to be done on OS level as SMB version 1 is not supported by Proxmox
 
@@ -62,7 +90,7 @@ Similar instruction are available also in https://dannyda.com/2020/05/17/how-to-
 
 4. Change ...
 
-    `#change the line PermitRootLogin without-password`
+    `PermitRootLogin without-password`
 
     to
 
