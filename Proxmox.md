@@ -1,4 +1,4 @@
-# Setting up Proxmox node
+# Setting up Proxmox node for Kotimme-datacenter
 
 1. Create node with ZFS-file system
 
