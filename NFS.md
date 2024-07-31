@@ -1,3 +1,14 @@
+# ZFS NFS
+
+Install kernel server
+
+    apt install nfs-kernel-server
+
+Set sharenfs value
+
+    zfs set sharenfs="rw=@192.168.68.0/24" oricopool-1/backup
+
+
 # Mounting NFS drive
 
 Followed these instructions:
