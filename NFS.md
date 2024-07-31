@@ -43,3 +43,9 @@ You need nfs-common
 Create mount
 
     mount 192.168.68.118:/nfs /nfs
+
+# Useful commands
+
+Check applicable NSF config
+
+    cat /var/lib/nfs/etab
