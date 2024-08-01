@@ -13,6 +13,10 @@
 * report only differences
 * recursive
 
+### Count amount of files
+
+    ls -l /oricopool-1/media/documents/photos | wc -l
+
 ### Run in background
 
 https://linuxize.com/post/how-to-run-linux-commands-in-background/
