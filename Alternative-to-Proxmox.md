@@ -1,6 +1,6 @@
 It might be silly to run Kubernetes on LXC but I like how LXCs organize each server.
 
-Plan ouline
+Plan outline
 
 1. Boot with Debian live image
 2. Install Debian "root on ZFS"
