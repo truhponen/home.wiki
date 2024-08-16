@@ -30,6 +30,10 @@ Copy iso to USB
 
     dd if=debian-live-12.4.0-amd64-standard.iso of=/dev/sdX bs=1M status=progress oflag=sync
 
+# Install Debian "root on ZFS"
+
+https://openzfs.github.io/openzfs-docs/Getting%20Started/Debian/Debian%20Bookworm%20Root%20on%20ZFS.html
+
 Get sudo
 
     sudo -i
