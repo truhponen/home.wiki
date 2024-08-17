@@ -145,3 +145,16 @@ Result for me was
 _Kubernetes control plane is running at https://192.168.68.6:6443_
 
 _CoreDNS is running at https://192.168.68.6:6443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy_
+
+## Install helm
+
+Configure repository
+
+    curl https://baltocdn.com/helm/signing.asc | gpg --dearmor | sudo tee /usr/share/keyrings/helm.gpg > /dev/null
+
+    echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/helm.gpg] https://baltocdn.com/helm/stable/debian/ all main" | sudo tee /etc/apt/sources.list.d/helm-stable-debian.list
+
+Install 
+
+    apt update
+    apt install helm
