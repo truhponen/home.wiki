@@ -129,3 +129,7 @@ I haven't bothered to understand these (swap should be off based on container co
 Initialize cluster
 
     kubeadm init
+
+As I'm lazy and using root...
+
+    export KUBECONFIG=/etc/kubernetes/admin.conf
