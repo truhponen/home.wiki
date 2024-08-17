@@ -110,3 +110,8 @@ add kubernetes repository to apt
     
     echo "deb [signed-by=/etc/apt/keyrings/cri-o-apt-keyring.gpg] https://pkgs.k8s.io/addons:/cri-o:/stable:/$CRIO_VERSION/deb/ /" |
         tee /etc/apt/sources.list.d/cri-o.list
+
+Install cri-o and kube-stuff
+
+    apt update
+    apt install -y cri-o kubelet kubeadm kubectl
