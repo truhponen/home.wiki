@@ -135,3 +135,7 @@ Initialize cluster
 As I'm lazy and using root...
 
     export KUBECONFIG=/etc/kubernetes/admin.conf
+
+Verify cluster based on these instructions https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+
+    kubectl cluster-info
