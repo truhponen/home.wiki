@@ -120,8 +120,12 @@ Start cri-o
 
     systemctl start crio.service
 
-I haven't bothered to understand these (swap should be off based on container configs)
+I haven't bothered to understand these (swap should be off based on container configs, modprobe cannot be performed)
 
     swapoff -a
     modprobe br_netfilter
     sysctl -w net.ipv4.ip_forward=1
+
+Initialize cluster
+
+    kubeadm init
