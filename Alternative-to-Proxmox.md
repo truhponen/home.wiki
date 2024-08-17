@@ -113,6 +113,8 @@ add kubernetes repository to apt
 
 Install cri-o and kube-stuff
 
+fuse-overlayfs was added based on https://github.com/containers/podman/issues/5721
+
     apt update
     apt install -y  fuse-overlayfs cri-o kubelet kubeadm kubectl
 
@@ -133,3 +135,8 @@ Initialize cluster
 As I'm lazy and using root...
 
     export KUBECONFIG=/etc/kubernetes/admin.conf
+
+Next kubectl based on these instructions https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
+
+    apt update
+    apt install -y kubectl
