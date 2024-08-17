@@ -67,3 +67,46 @@ Unencrypted pool to DISK2
     bpool mirror \
     /dev/disk/by-id/nvme-eui.002538b371b4cbb4-part3 \
     /dev/disk/by-id/ata-ADATA_SU650_2O0429Q9GCPW-part3
+
+
+Kubernetes
+
+Instance
+
+Config from https://microk8s.io/docs/install-lxd
+
+Additionally Kubernetes requires config file of system ... which I just pushed as is
+
+On host:
+
+    incus file push /boot/config-6.1.0-23-amd64 kube-1/boot/config-6.1.0-23-amd64
+
+Instruction from https://github.com/cri-o/packaging/blob/main/README.md#usage
+
+On instance:
+
+set variables:
+
+    KUBERNETES_VERSION=v1.31
+    CRIO_VERSION=v1.30
+
+install basic stuff if not installed
+
+    apt update
+    apt install -y software-properties-common curl
+
+add kubernetes repository to apt
+
+    curl -fsSL https://pkgs.k8s.io/core:/stable:/$KUBERNETES_VERSION/deb/Release.key |
+        gpg --dearmor -o /etc/apt/keyrings/kubernetes-apt-keyring.gpg
+    
+    echo "deb [signed-by=/etc/apt/keyrings/kubernetes-apt-keyring.gpg] https://pkgs.k8s.io/core:/stable:/$KUBERNETES_VERSION/deb/ /" |
+        tee /etc/apt/sources.list.d/kubernetes.list
+
+add kubernetes repository to apt
+
+    curl -fsSL https://pkgs.k8s.io/addons:/cri-o:/stable:/$CRIO_VERSION/deb/Release.key |
+        gpg --dearmor -o /etc/apt/keyrings/cri-o-apt-keyring.gpg
+    
+    echo "deb [signed-by=/etc/apt/keyrings/cri-o-apt-keyring.gpg] https://pkgs.k8s.io/addons:/cri-o:/stable:/$CRIO_VERSION/deb/ /" |
+        tee /etc/apt/sources.list.d/cri-o.list
