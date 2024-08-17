@@ -132,9 +132,13 @@ Initialize cluster
 
     kubeadm init
 
-As I'm lazy and using root...
+As I'm lazy and using root... but this doesn't work
 
     export KUBECONFIG=/etc/kubernetes/admin.conf
+
+I had to copy config correct place
+
+   cp /etc/kubernetes/admin.conf ~/.kube/config
 
 Verify cluster based on these instructions https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
