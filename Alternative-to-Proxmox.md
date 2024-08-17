@@ -139,3 +139,8 @@ As I'm lazy and using root...
 Verify cluster based on these instructions https://kubernetes.io/docs/tasks/tools/install-kubectl-linux/
 
     kubectl cluster-info
+
+Result for me was 
+
+`Kubernetes control plane is running at https://192.168.68.6:6443`
+`CoreDNS is running at https://192.168.68.6:6443/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy`
