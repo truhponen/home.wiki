@@ -114,4 +114,8 @@ add kubernetes repository to apt
 Install cri-o and kube-stuff
 
     apt update
-    apt install -y cri-o kubelet kubeadm kubectl
+    apt install -y  fuse-overlayfs cri-o kubelet kubeadm kubectl
+
+Start cri-o
+
+    systemctl start crio.service
