@@ -158,3 +158,14 @@ Install
 
     apt update
     apt install helm
+
+## Install dashboard
+
+Add repo
+
+    helm repo add kubernetes-dashboard https://kubernetes.github.io/dashboard/
+
+Install 
+
+    helm upgrade --install kubernetes-dashboard kubernetes-dashboard/kubernetes-dashboard --create-namespace --namespace kubernetes-dashboard
+    
