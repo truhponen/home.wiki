@@ -30,7 +30,7 @@ Copy iso to USB
 
     dd if=debian-live-12.4.0-amd64-standard.iso of=/dev/sdX bs=1M status=progress oflag=sync
 
-# Install Debian "root on ZFS"
+## Install Debian "root on ZFS"
 
 https://openzfs.github.io/openzfs-docs/Getting%20Started/Debian/Debian%20Bookworm%20Root%20on%20ZFS.html
 
@@ -69,7 +69,7 @@ Unencrypted pool to DISK2
     /dev/disk/by-id/ata-ADATA_SU650_2O0429Q9GCPW-part3
 
 
-Kubernetes
+## Install Kubernetes
 
 Instance
 
