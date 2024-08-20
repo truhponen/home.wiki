@@ -5,3 +5,7 @@ Install Incus
 Initialize
 
     incus admin init
+
+## UI
+
+Installed from https://github.com/zabbly/incus
