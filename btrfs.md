@@ -30,7 +30,9 @@ Assuming you have two btrfs-partitions
 
     btrfs filesystem show
 
-### Another way 
+### Another way
+
+Replaces steps 3 - 5
 
 1. Before mounting 
 
@@ -39,4 +41,3 @@ Assuming you have two btrfs-partitions
 2. Mount to folder
 
     mount /dev/sda1 /data
-btrfs filesystem show
