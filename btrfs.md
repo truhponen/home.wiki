@@ -30,7 +30,7 @@ Assuming you have two btrfs-partitions
 
     btrfs filesystem show
 
-## Other way 
+### Another way 
 
 1. Before mounting 
 
