@@ -12,7 +12,7 @@ create new configuration
 
 Content of configuration
 
-    [config]
+    [config-shared]
     # to follow symlinks
     follow symlinks = yes
     # to allow symlinks from outside
@@ -26,11 +26,11 @@ Content of configuration
 
 Create user
 
-    adduser manager
+    adduser samba
 
 Add Samba password
 
-    smbpasswd -a manager
+    smbpasswd -a samba
 
 # Client
 
