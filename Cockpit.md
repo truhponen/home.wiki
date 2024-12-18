@@ -1,4 +1,4 @@
-Source: https://www.apalrd.net/posts/2023/ultimate_nas/
+Source: https://www.apalrd.net/posts/2023/ultimate_nas/ 
 
 Install to LXC without recommends
 
