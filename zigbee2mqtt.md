@@ -1,3 +1,13 @@
+---
+title: Zigbee2MQTT
+description: 
+published: true
+date: 2024-12-18T15:47:51.290Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:39:36.488Z
+---
+
 _I decided to move my Home automation Docker setup from Raspberry Pi to Proxmox's LXC-container._ 
 
 _To make my Zigbee network to work ..._
