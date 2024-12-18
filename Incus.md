@@ -1,4 +1,4 @@
-Install Incus 
+Install Incus
 
     apt install incus
 
