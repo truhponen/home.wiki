@@ -1,4 +1,4 @@
-### Size of directory
+### Size of directory 
 
     du -sh /var
 
