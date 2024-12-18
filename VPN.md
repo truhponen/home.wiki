@@ -1,4 +1,4 @@
-# Modem setting (ZTE MC801A)
+# Modem setting (ZTE MC801A) 
 
 e.g. After reset
 
