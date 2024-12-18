@@ -1,4 +1,4 @@
-Create archive with gz-compression
+Create archive with gz-compression 
 
     tar cvzf [archive-file] [file or directory to be archived]
 
