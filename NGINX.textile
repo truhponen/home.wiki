@@ -1,4 +1,4 @@
-<pre><code>events {}
+<pre><code>events {} 
 http {
     server {
         listen 80;
