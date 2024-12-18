@@ -1,3 +1,13 @@
+---
+title: nfs
+description: 
+published: true
+date: 2024-12-18T15:37:10.263Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:30:35.357Z
+---
+
 # ZFS NFS 
 
 Install kernel server

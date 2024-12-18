@@ -1,3 +1,13 @@
+---
+title: linux
+description: 
+published: true
+date: 2024-12-18T15:36:51.875Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:30:32.025Z
+---
+
 ### Size of directory 
 
     du -sh /var

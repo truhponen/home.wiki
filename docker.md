@@ -1,3 +1,13 @@
+---
+title: docker
+description: 
+published: true
+date: 2024-12-18T15:35:54.952Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:30:17.840Z
+---
+
 # Creating container image using Docker 
 
 To Docker hub

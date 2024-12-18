@@ -1,3 +1,13 @@
+---
+title: home-assistant-voice
+description: 
+published: true
+date: 2024-12-18T15:36:12.704Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:30:21.551Z
+---
+
 Links to containers from https://www.home-assistant.io/blog/2023/04/27/year-of-the-voice-chapter-2/ 
 
 # Piper

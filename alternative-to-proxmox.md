@@ -1,8 +1,8 @@
 ---
-title: Alternative-to-Proxmox
+title: alternative-to-proxmox
 description: 
 published: true
-date: 2024-12-18T15:25:00.538Z
+date: 2024-12-18T15:35:29.327Z
 tags: 
 editor: markdown
 dateCreated: 2024-12-18T15:24:57.318Z

@@ -1,3 +1,13 @@
+---
+title: dnsmasq
+description: 
+published: true
+date: 2024-12-18T15:35:15.407Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:30:14.436Z
+---
+
 1. Update 
 
        apt-get update
