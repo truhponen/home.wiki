@@ -1,1 +1,0 @@
-`bin/kc.[sh|bat] start --proxy edge`
