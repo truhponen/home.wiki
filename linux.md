@@ -2,11 +2,18 @@
 title: linux
 description: 
 published: true
-date: 2024-12-18T15:36:51.875Z
+date: 2024-12-18T15:42:57.987Z
 tags: 
 editor: markdown
 dateCreated: 2024-12-18T15:30:32.025Z
 ---
+
+### Find
+
+Find all files that are over 100Mb 
+
+    find / -type f -size +100M
+
 
 ### Size of directory 
 
