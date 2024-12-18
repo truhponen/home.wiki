@@ -1,3 +1,13 @@
+---
+title: btrfs
+description: 
+published: true
+date: 2024-12-18T15:25:05.847Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:25:04.009Z
+---
+
 # Add new raid1 btrfs filesystem 
 
 Assuming you have two btrfs-partitions

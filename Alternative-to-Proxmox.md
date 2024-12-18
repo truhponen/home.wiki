@@ -1,3 +1,13 @@
+---
+title: Alternative-to-Proxmox
+description: 
+published: true
+date: 2024-12-18T15:25:00.538Z
+tags: 
+editor: markdown
+dateCreated: 2024-12-18T15:24:57.318Z
+---
+
 It might be silly to run Kubernetes on LXC but I like how LXCs organize each server. 
 
 Plan outline
