@@ -1,4 +1,4 @@
-It might be silly to run Kubernetes on LXC but I like how LXCs organize each server.
+It might be silly to run Kubernetes on LXC but I like how LXCs organize each server. 
 
 Plan outline
 
