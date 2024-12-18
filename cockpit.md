@@ -1,8 +1,8 @@
 ---
-title: cockpit
+title: Cockpit
 description: 
 published: true
-date: 2024-12-18T15:35:42.931Z
+date: 2024-12-18T15:51:00.562Z
 tags: 
 editor: markdown
 dateCreated: 2024-12-18T15:30:11.055Z
