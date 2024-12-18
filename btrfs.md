@@ -1,4 +1,4 @@
-# Add new raid1 btrfs filesystem
+# Add new raid1 btrfs filesystem 
 
 Assuming you have two btrfs-partitions
 
